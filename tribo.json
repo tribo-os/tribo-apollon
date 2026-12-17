@@ -1,0 +1,21 @@
+{
+  "nome": "Tribo Apollon UML",
+  "versao": "1.0.0",
+  "categoria": "Desenvolvimento",
+  "descricao": "Editor UML open-source focado em diagramas de Classe, Objetos, Atividades, Casos de Uso, Comunicação e Componentes.",
+  "licenca": "MIT",
+  "schema": 1,
+  "uuid": "a9137c65-c93c-5b04-9758-89df76aa3904",
+  "id": "tribo-os--a9137c65c93c5b04975889df76aa3904",
+  "icone": "icon.svg",
+  "entrada": "index.html",
+  "tipo": "web",
+  "modulo": null,
+  "servicos": [],
+  "dependencias": [],
+  "permissoes": [],
+  "mimeTypes": [
+    "application/json",
+    "image/svg+xml"
+  ]
+}

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" fill="none">
+  <defs>
+    <linearGradient id="ap-bg" x1="0" y1="0" x2="128" y2="128" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#1e3a8a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="120" height="120" rx="26" fill="url(#ap-bg)" stroke="#3b82f6" stroke-width="2"/>
+  <!-- Caixa Classe UML Topo -->
+  <rect x="34" y="18" width="60" height="36" rx="6" fill="#1e293b" stroke="#60a5fa" stroke-width="2.5"/>
+  <line x1="34" y1="31" x2="94" y2="31" stroke="#60a5fa" stroke-width="2"/>
+  <rect x="44" y="22" width="40" height="5" rx="2" fill="#e0f2fe"/>
+  <rect x="42" y="37" width="32" height="4" rx="2" fill="#93c5fd"/>
+  <rect x="42" y="44" width="24" height="4" rx="2" fill="#60a5fa"/>
+  <!-- Herança UML -->
+  <polygon points="64,54 58,64 70,64" fill="#0f172a" stroke="#93c5fd" stroke-width="2"/>
+  <path d="M64 64V72M64 72H36V82M64 72H92V82" stroke="#93c5fd" stroke-width="2.5"/>
+  <!-- Subclasses -->
+  <rect x="16" y="82" width="40" height="26" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="16" y1="93" x2="56" y2="93" stroke="#38bdf8" stroke-width="1.5"/>
+  <rect x="72" y="82" width="40" height="26" rx="5" fill="#1e293b" stroke="#38bdf8" stroke-width="2"/>
+  <line x1="72" y1="93" x2="112" y2="93" stroke="#38bdf8" stroke-width="1.5"/>
+</svg>
